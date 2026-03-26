@@ -1,0 +1,3 @@
+# Hashes of file build rules.
+3401db4b6cf2cae0f368808163b55808 CMakeFiles/GoldenSpiral_autogen
+0dfda1bd523dcc6f9ed423216f9127a9 GoldenSpiral_autogen/timestamp

@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-a0ec42b76b9c368a61cd.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "GoldenSpiral",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "GoldenSpiral::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-GoldenSpiral-Debug-a5c73177ee49239606c1.json",
+					"name" : "GoldenSpiral",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "GoldenSpiral_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-GoldenSpiral_autogen-Debug-c5ca741ae06753a2e95a.json",
+					"name" : "GoldenSpiral_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "GoldenSpiral_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-GoldenSpiral_autogen_timestamp_deps-Debug-c9558b2f370ee65d596f.json",
+					"name" : "GoldenSpiral_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/chrys/Documents/GitHub/GoldenSpiral/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug",
+		"source" : "C:/Users/chrys/Documents/GitHub/GoldenSpiral"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
